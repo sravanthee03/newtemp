@@ -18,11 +18,11 @@ import { setupSocketIO } from '@/socket'
 
 // Import routes
 import authRoutes from '@/routes/auth'
-import projectRoutes from '@/routes/projects'
+//import projectRoutes from '@/routes/projects'
 import fileRoutes from '@/routes/files'
-import analysisRoutes from '@/routes/analysis'
-import resultsRoutes from '@/routes/results'
-import systemRoutes from '@/routes/system'
+//import analysisRoutes from '@/routes/analysis'
+//import resultsRoutes from '@/routes/results'
+//import systemRoutes from '@/routes/system'
 
 // Load environment variables
 dotenv.config()
@@ -87,11 +87,11 @@ async function startServer() {
 
     // API routes
     app.use('/api/auth', authRoutes)
-    app.use('/api/projects', projectRoutes)
+    //app.use('/api/projects', projectRoutes)
     app.use('/api/files', fileRoutes)
-    app.use('/api/analysis', analysisRoutes)
-    app.use('/api/results', resultsRoutes)
-    app.use('/api/system', systemRoutes)
+    //app.use('/api/analysis', analysisRoutes)
+    //app.use('/api/results', resultsRoutes)
+    //app.use('/api/system', systemRoutes)
 
     // API documentation (in development)
     if (config.env === 'development') {
